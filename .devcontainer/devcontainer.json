@@ -1,8 +1,8 @@
 {
-  "name": "Linux Mint",
+  "name": "Ubuntu 27.04 (Tenacious T-Rex)",
   "service": "qemu",
   "containerEnv": {
-    "BOOT": "mint"
+    "BOOT": "https://cdimage.ubuntu.com/ubuntu/releases/tenacious/release/snapshot-1/ubuntu-27.04-snapshot1-desktop-amd64v3.iso"
   },
   "forwardPorts": [8006],
   "portsAttributes": {
